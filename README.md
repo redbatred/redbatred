@@ -90,6 +90,13 @@ Game clients I designed and built: presentation, animation, UI and feel, on top 
       <sub>Expo · React Native · TypeScript · Express · Prisma · PostgreSQL · Socket.IO</sub>
     </td>
   </tr>
+  <tr>
+    <td valign="top"><a href="https://github.com/redbatred/osaka-tv"><b>OSaka</b></a></td>
+    <td>
+      Home screen for Google TV and LG webOS TVs: one web UI with shader-drawn and filmed wallpapers, a clock with the weather, and a phone remote. A Python installer or an Android phone app finds the TVs on the Wi-Fi and installs it.<br>
+      <sub>JavaScript · WebGL · Java · Android · webOS · Python</sub>
+    </td>
+  </tr>
 </table>
 
 ### Tools I reach for
