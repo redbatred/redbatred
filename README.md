@@ -10,7 +10,7 @@ I make games and the software around them: gameplay systems, interfaces that fee
   <tr>
     <td width="50%" valign="top">
       <img src="assets/edict-gameplay.jpg" alt="Edict Forty-Four gameplay: the records clerk's desk, with an applicant at the window and her papers laid out for inspection" width="100%"><br>
-      <b>Edict Forty-Four</b><br>
+      <a href="https://github.com/redbatred/edict-forty-four"><b>Edict Forty-Four</b></a><br>
       A records clerk decides which families the state counts.<br>
       <sub>Godot 4 · Coming to Steam</sub>
     </td>
