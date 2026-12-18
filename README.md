@@ -58,7 +58,7 @@ Game clients I designed and built: presentation, animation, UI and feel, on top 
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="assets/last-launch.jpg" alt="Last Launch during free games: a win on two ways, with the rocket and the black hole outside" width="100%">
+      <img src="assets/last-launch.jpg" alt="Last Launch in deep space: the reels beside a black hole, with a ship flying past" width="100%">
     </td>
     <td width="50%" valign="top">
       <img src="assets/emberline-express-win.jpg" alt="Emberline Express big win, shown on a railway departures board" width="100%">
