@@ -99,7 +99,7 @@ Game clients I designed and built: presentation, animation, UI and feel, on top 
   </tr>
 </table>
 
-### Tools I reach for
+## Tools I reach for
 
 Godot / GDScript · TypeScript · Svelte · PixiJS · Spine · Phaser · React Native / Expo · Node · Go · Kotlin · PostgreSQL · Blender
 
